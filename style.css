@@ -52,7 +52,7 @@ html[lang=en] .lead{font-family:'Schibsted Grotesk',sans-serif; font-weight:600}
 .stat b{display:block; font-family:'El Messiri',serif; font-size:30px; line-height:1}
 .stat span{font-size:13.5px; color:var(--muted)}
 .hero-photo{position:relative; max-width:440px; margin-inline-start:auto}
-.hero-photo img{width:100%; border-radius:24px; object-fit:cover; aspect-ratio:1/1; box-shadow:0 30px 60px -32px rgba(14,27,44,.45); border:1px solid var(--line)}
+.hero-photo img{width:100%; height:auto; border-radius:24px; object-fit:cover; aspect-ratio:1/1; box-shadow:0 30px 60px -32px rgba(14,27,44,.45); border:1px solid var(--line)}
 @media(max-width:900px){.hero{grid-template-columns:1fr; gap:30px; padding-top:40px}.hero-photo{order:-1; max-width:300px; margin-inline-start:0}}
 
 /* sections */
