@@ -95,6 +95,12 @@ a.card:hover .card-arrow{opacity:1}
 .chips li:hover{border-color:var(--teal); color:var(--teal)}
 .chips.big li{font-size:15.5px; padding:10px 16px}
 
+.svc{list-style:none; counter-reset:s; margin:0; padding:0; display:grid; grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); gap:1px; background:var(--line); border:1px solid var(--line); border-radius:var(--radius); overflow:hidden}
+.svc li{background:var(--panel); padding:24px; display:flex; flex-direction:column; gap:8px}
+.svc b{font-family:'El Messiri',serif; font-size:19px}
+html[lang=en] .svc b{font-family:'Schibsted Grotesk',sans-serif; font-weight:600}
+.svc span{color:var(--muted); font-size:15px; line-height:1.65}
+
 /* skills */
 .skills{display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:26px}
 .skill h3{font-size:17px; margin-bottom:12px; color:var(--gold)}
